@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" GroupingSetting="Alphabetical" MembersFormat="NameAndType">
+  <Class Name="EstudioDomain.Base.BaseEntity">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Base\BaseEntity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EstudioDomain.EstiloMusical">
+    <Position X="3.25" Y="0.5" Width="1.5" />
+    <InheritanceLine Type="EstudioDomain.Base.BaseEntity" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>EstiloMusical.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EstudioDomain.SalaEstudio">
+    <Position X="6.25" Y="0.5" Width="1.75" />
+    <InheritanceLine Type="EstudioDomain.Base.BaseEntity" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>SalaEstudio.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EstudioDomain.Equipamento">
+    <Position X="9.25" Y="0.5" Width="1.75" />
+    <InheritanceLine Type="EstudioDomain.Base.BaseEntity" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Equipamento.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EstudioDomain.Cliente">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <InheritanceLine Type="EstudioDomain.Base.BaseEntity" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Cliente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EstudioDomain.Banda">
+    <Position X="3.25" Y="3.5" Width="1.5" />
+    <InheritanceLine Type="EstudioDomain.Base.BaseEntity" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Banda.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Cliente" />
+      <Property Name="EstiloMusical" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="EstudioDomain.Reserva">
+    <Position X="6.25" Y="3.5" Width="2" />
+    <InheritanceLine Type="EstudioDomain.Base.BaseEntity" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Reserva.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Banda" />
+      <Property Name="SalaEstudio" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="ReservaEquipamentos" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="EstudioDomain.ReservaEquipamento">
+    <Position X="9.25" Y="3.5" Width="1.75" />
+    <InheritanceLine Type="EstudioDomain.Base.BaseEntity" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ReservaEquipamento.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Equipamento" />
+      <Property Name="Reserva" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

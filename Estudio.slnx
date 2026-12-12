@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EstudioApp/EstudioApp.csproj" />
+  <Project Path="EstudioDomain/EstudioDomain.csproj" />
+  <Project Path="EstudioRepository/EstudioRepository.csproj" />
+  <Project Path="EstudioService/EstudioService.csproj" />
+  <Project Path="EstudioTest/EstudioTest.csproj" />
+</Solution>
